@@ -3,24 +3,106 @@
   "meta": {
     "name": "Pikmin: The Last 100 Days",
     "author": "kennymonster454",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "name_en": "Pikmin: The Last 100 Days"
   },
   "worldmap": "game",
-  "intro": "Your one-way escape pod has crash-landed in an overgrown wilderness. A strange leaf-virus is spreading across your face. You have 100 days to recover five ship components and rebuild the pod thrusters. Orange, Cyan, and White are campaign colour themes for the familiar Pikmin roles; this first playable build uses the game's standard Pikmin colours until custom character models are exported.",
-  "intro_en": "Your one-way escape pod has crash-landed in an overgrown wilderness. A strange leaf-virus is spreading across your face. You have 100 days to recover five ship components and rebuild the pod thrusters. Orange, Cyan, and White are campaign colour themes for the familiar Pikmin roles; this first playable build uses the game's standard Pikmin colours until custom character models are exported.",
+  "intro": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover five ship components and rebuild the pod thruster. The Orange Pikmin are the first to join you (using the Red Pikmin role), followed by Blue Pikmin in Shallow Basin after the first thruster is assembled. Reach day 20 to open High Falls, where Yellow Pikmin can reach high-up ship parts.",
+  "intro_en": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover five ship components and rebuild the pod thruster. The Orange Pikmin are the first to join you (using the Red Pikmin role), followed by Blue Pikmin in Shallow Basin after the first thruster is assembled. Reach day 20 to open High Falls, where Yellow Pikmin can reach high-up ship parts.",
   "diary": [
-    {"day": 1, "zone": "impact_site", "text": "The pod cannot fly. I found a few Red Pikmin and the first two components. I need to keep moving.", "text_en": "The pod cannot fly. I found a few Red Pikmin and the first two components. I need to keep moving."},
-    {"day": 30, "text": "The leaves keep spreading. The pod needs more parts, and the shoreline may hold another route.", "text_en": "The leaves keep spreading. The pod needs more parts, and the shoreline may hold another route."},
-    {"day": 70, "text": "The thruster assembly is nearly complete. There is not much time left.", "text_en": "The thruster assembly is nearly complete. There is not much time left."}
+    {
+      "day": 1,
+      "zone": "impact_site",
+      "text": "The pod cannot fly. The Orange Onion is here, and the first two components should let me assemble a working thruster.",
+      "text_en": "The pod cannot fly. The Orange Onion is here, and the first two components should let me assemble a working thruster."
+    },
+    {
+      "day": 3,
+      "zone": "shallow_basin",
+      "text": "The thruster is ready. I found the Blue Onion in Shallow Basin.",
+      "text_en": "The thruster is ready. I found the Blue Onion in Shallow Basin."
+    },
+    {
+      "day": 20,
+      "text": "Day 20. A new route has opened: High Falls. The Yellow Pikmin should be able to reach the parts above the ground.",
+      "text_en": "Day 20. A new route has opened: High Falls. The Yellow Pikmin should be able to reach the parts above the ground."
+    },
+    {
+      "day": 70,
+      "text": "The last components are within reach. I need to finish the escape pod before day 100.",
+      "text_en": "The last components are within reach. I need to finish the escape pod before day 100."
+    }
   ],
   "zones": [
-    {"id": "impact_site", "name": "Escape Pod Clearing", "name_en": "Escape Pod Clearing", "pos": [0.18, 0.52]},
-    {"id": "shallow_basin", "name": "Shallow Basin", "name_en": "Shallow Basin", "pos": [0.51, 0.36], "unlock": {"all": [{"type": "parts", "count": 2}]}},
-    {"id": "root_hollow", "name": "Root Hollow", "name_en": "Root Hollow", "pos": [0.82, 0.58], "unlock": {"all": [{"type": "parts", "count": 3}, {"type": "onion", "color": "blue"}]}}
+    {
+      "id": "impact_site",
+      "name": "Escape Pod Clearing",
+      "name_en": "Escape Pod Clearing",
+      "pos": [
+        0.18,
+        0.52
+      ]
+    },
+    {
+      "id": "shallow_basin",
+      "name": "Shallow Basin",
+      "name_en": "Shallow Basin",
+      "pos": [
+        0.5,
+        0.35
+      ],
+      "unlock": {
+        "all": [
+          {
+            "type": "parts",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "high_falls",
+      "name": "High Falls",
+      "name_en": "High Falls",
+      "pos": [
+        0.82,
+        0.58
+      ],
+      "unlock": {
+        "all": [
+          {
+            "type": "day",
+            "count": 20
+          },
+          {
+            "type": "onion",
+            "color": "blue"
+          }
+        ]
+      }
+    }
   ],
-  "paths": [["impact_site", "shallow_basin"], ["shallow_basin", "root_hollow"]],
-  "start": {"zone": "impact_site", "onions": ["red"], "pikmin": {"blue": 0, "red": 10, "yellow": 0}},
+  "paths": [
+    [
+      "impact_site",
+      "shallow_basin"
+    ],
+    [
+      "shallow_basin",
+      "high_falls"
+    ]
+  ],
+  "start": {
+    "zone": "impact_site",
+    "onions": [
+      "red"
+    ],
+    "pikmin": {
+      "blue": 0,
+      "red": 10,
+      "yellow": 0
+    }
+  },
   "ending": {
     "type": "parts",
     "count": 5,
