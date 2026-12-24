@@ -1,29 +1,100 @@
 {
-  "id": "impact_site",
-  "name": "Impact Site",
-  "description": "The overgrown clearing where the one-way escape pod came down.",
-  "start": {"x": 0, "y": 0, "z": 0},
-  "areas": [
-    {"id": "pod_clearing", "name": "Escape Pod Clearing", "position": {"x": 0, "y": 0, "z": 0}, "description": "The pod's damaged landing area and campaign hub."},
-    {"id": "fern_trail", "name": "Fern Trail", "position": {"x": 18, "y": 0, "z": 12}, "description": "A narrow route through tall foliage; first Orange Pikmin encounter."},
-    {"id": "shallow_basin", "name": "Shallow Basin", "position": {"x": 34, "y": 0, "z": -8}, "description": "A water route that introduces Cyan Pikmin."},
-    {"id": "root_hollow", "name": "Root Hollow", "position": {"x": -22, "y": -2, "z": 20}, "description": "A low tunnel with buried caches and White Pikmin."},
-    {"id": "parts_ridge", "name": "Parts Ridge", "position": {"x": 52, "y": 5, "z": 18}, "description": "A raised overlook where recovered ship components are staged."}
+  "format": 2,
+  "modes": [
+    "solo"
   ],
-  "objectives": [
-    {"id": "inspect_pod", "title": "Inspect the Escape Pod", "type": "explore", "target": "pod_clearing", "required": true},
-    {"id": "find_orange", "title": "Find Orange Pikmin", "type": "discover", "target": "orange", "required": true},
-    {"id": "find_cyan", "title": "Find Cyan Pikmin", "type": "discover", "target": "cyan", "required": true},
-    {"id": "find_white", "title": "Find White Pikmin", "type": "discover", "target": "white", "required": true},
-    {"id": "recover_parts", "title": "Recover Ship Components", "type": "collect", "target": "ship_parts", "count": 5, "required": true},
-    {"id": "assemble_thrusters", "title": "Assemble the Thrusters", "type": "craft", "target": "escape_pod_thrusters", "required": true}
-  ],
-  "collectibles": [
-    {"id": "navigation_core", "name": "Navigation Core", "area": "fern_trail"},
-    {"id": "fuel_cell", "name": "Fuel Cell", "area": "shallow_basin"},
-    {"id": "stabilizer", "name": "Stabilizer Assembly", "area": "root_hollow"},
-    {"id": "thruster_nozzle_a", "name": "Thruster Nozzle A", "area": "parts_ridge"},
-    {"id": "thruster_nozzle_b", "name": "Thruster Nozzle B", "area": "parts_ridge"}
-  ],
-  "exits": [{"id": "launch_route", "to": "ending", "unlockedBy": "assemble_thrusters"}]
+  "symmetry": "none",
+  "meta": {
+    "name": "Escape Pod Clearing",
+    "author": "kennymonster454",
+    "version": "1.0"
+  },
+  "bounds": {
+    "minX": -1600,
+    "maxX": 1600,
+    "minZ": -900,
+    "maxZ": 900,
+    "wallHeight": 150
+  },
+  "environment": {
+    "baseStage": "stages/chal0.ini",
+    "fog": 1,
+    "brightness": 1,
+    "sun": {
+      "dir": [
+        0.32,
+        -0.92,
+        0.23
+      ]
+    },
+    "tint": [
+      255,
+      255,
+      255
+    ]
+  },
+  "terrain": {
+    "type": "flat",
+    "source": "courses/practice/practice.mod",
+    "cell": 50
+  },
+  "story": {
+    "captains": [
+      {
+        "pos": [
+          -250,
+          0
+        ],
+        "face": 0
+      }
+    ],
+    "ship": {
+      "pos": [
+        -500,
+        -100
+      ],
+      "face": 0
+    },
+    "onions": [
+      {
+        "color": "red",
+        "pos": [
+          -350,
+          250
+        ],
+        "buried": false
+      }
+    ],
+    "parts": [
+      {
+        "id": "uf01",
+        "pos": [
+          -150,
+          120
+        ]
+      },
+      {
+        "id": "uf02",
+        "pos": [
+          100,
+          220
+        ]
+      }
+    ],
+    "rules": {
+      "objective": "parts",
+      "target": 2,
+      "days": 1,
+      "startPikmin": {
+        "blue": 0,
+        "red": 10,
+        "yellow": 0
+      },
+      "medals": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0
+      }
+    }
+  }
 }
