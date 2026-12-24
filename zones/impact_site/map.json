@@ -5,16 +5,16 @@
   ],
   "symmetry": "none",
   "meta": {
-    "name": "Escape Pod Clearing",
+    "name": "Impact Site",
     "author": "kennymonster454",
-    "version": "1.0"
+    "version": "2.0"
   },
   "bounds": {
     "minX": -1600,
     "maxX": 1600,
     "minZ": -900,
     "maxZ": 900,
-    "wallHeight": 150
+    "wallHeight": 180
   },
   "environment": {
     "baseStage": "stages/chal0.ini",
@@ -38,6 +38,74 @@
     "source": "courses/practice/practice.mod",
     "cell": 50
   },
+  "blocks": [
+    {
+      "kind": "ground",
+      "pos": [
+        -700,
+        0,
+        250
+      ],
+      "size": [
+        650,
+        70,
+        500
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        250,
+        0,
+        -250
+      ],
+      "size": [
+        500,
+        55,
+        400
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        -1000,
+        90,
+        -150
+      ],
+      "size": [
+        90,
+        180,
+        650
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        600,
+        100,
+        350
+      ],
+      "size": [
+        90,
+        200,
+        600
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        1050,
+        0,
+        -350
+      ],
+      "size": [
+        450,
+        60,
+        350
+      ]
+    }
+  ],
+  "ponds": [],
   "story": {
     "captains": [
       {
@@ -76,14 +144,21 @@
       {
         "id": "uf02",
         "pos": [
-          100,
-          220
+          300,
+          350
+        ]
+      },
+      {
+        "id": "uf03",
+        "pos": [
+          950,
+          -250
         ]
       }
     ],
     "rules": {
       "objective": "parts",
-      "target": 2,
+      "target": 3,
       "days": 1,
       "startPikmin": {
         "blue": 0,
