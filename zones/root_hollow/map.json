@@ -96,5 +96,10 @@
         "gold": 0
       }
     }
+  },
+  "routes": {
+    "auto": true,
+    "step": 150,
+    "margin": 100
   }
 }
