@@ -7,14 +7,14 @@
   "meta": {
     "name": "Shallow Basin",
     "author": "kennymonster454",
-    "version": "1.0"
+    "version": "2.0"
   },
   "bounds": {
     "minX": -1600,
     "maxX": 1600,
     "minZ": -900,
     "maxZ": 900,
-    "wallHeight": 150
+    "wallHeight": 180
   },
   "environment": {
     "baseStage": "stages/chal0.ini",
@@ -38,6 +38,88 @@
     "source": "courses/practice/practice.mod",
     "cell": 50
   },
+  "blocks": [
+    {
+      "kind": "ground",
+      "pos": [
+        -900,
+        0,
+        550
+      ],
+      "size": [
+        500,
+        65,
+        350
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        0,
+        0,
+        -600
+      ],
+      "size": [
+        600,
+        65,
+        300
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        950,
+        0,
+        500
+      ],
+      "size": [
+        500,
+        65,
+        350
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        -500,
+        100,
+        -50
+      ],
+      "size": [
+        100,
+        200,
+        600
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        650,
+        100,
+        -50
+      ],
+      "size": [
+        100,
+        200,
+        600
+      ]
+    }
+  ],
+  "ponds": [
+    {
+      "center": [
+        0,
+        0
+      ],
+      "radius": [
+        720,
+        560
+      ],
+      "island": 220,
+      "depth": 180,
+      "surface": 0
+    }
+  ],
   "story": {
     "captains": [
       {
@@ -59,24 +141,38 @@
       {
         "color": "blue",
         "pos": [
-          -350,
-          250
+          1050,
+          -500
         ],
         "buried": false
       }
     ],
     "parts": [
       {
-        "id": "uf03",
+        "id": "uf04",
         "pos": [
-          -150,
-          120
+          -1100,
+          -450
+        ]
+      },
+      {
+        "id": "uf05",
+        "pos": [
+          150,
+          650
+        ]
+      },
+      {
+        "id": "uf06",
+        "pos": [
+          1050,
+          400
         ]
       }
     ],
     "rules": {
       "objective": "parts",
-      "target": 1,
+      "target": 3,
       "days": 1,
       "startPikmin": {
         "blue": 0,
