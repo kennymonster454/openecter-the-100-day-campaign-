@@ -1,23 +1,23 @@
 # Pikmin: The Last 100 Days
 
-A custom OpenNectar campaign concept.
+A custom OpenNectar Pikmin 1 campaign.
 
-## Premise
-You are a stranded captain whose one-way escape pod has crash-landed. A strange leaf-virus has covered your face in foliage. You have 100 days to recover missing ship components, build working thrusters, and escape before the infection takes hold.
+## Download and import
+Download `Pikmin_The_Last_100_Days.nectarpack` from the repository's downloadable files. In the OpenNectar launcher for **Pikmin 1**, open **Content → Import** and select the `.nectarpack` file using Android's file picker. The campaign should then appear in the Campaigns list.
 
-## Pikmin palette
-- **Orange** — red-role strength and fire resistance, recolored orange.
-- **Cyan** — blue-role water capability, recolored cyan.
-- **White** — yellow-role utility, recolored white.
+## Campaign
+Your one-way escape pod has crash-landed. A leaf-virus is spreading across the captain's face, and you have 100 days to recover five ship components and escape.
 
-## Repository layout
-- `campaign.json` — campaign metadata and progression.
-- `zones/impact_site/map.json` — first-zone layout and objectives.
-- `models/README.md` — character model asset plan.
-- `docs/BUILD_STATUS.md` — implementation and test status.
+Three zones:
+1. Escape Pod Clearing — start with 10 Red Pikmin; recover two components.
+2. Shallow Basin — unlock after two components; discover the Blue Onion and recover another component.
+3. Root Hollow — unlock after three components and the Blue Onion; recover the final two components.
 
-## Compatibility note
-This is the initial source scaffold. The campaign and map JSON still need validation against the exact OpenNectar build. Character source meshes must be fitted, rigged, and exported through OpenNectar Model Maker before they can be called native game assets.
+The campaign uses OpenNectar's standard Pikmin colours in this first importable build. Orange/Cyan/White custom recolours and the leaf-covered captain are not included as native character files yet.
 
-## Development goal
-Build in playable slices: landing zone, Pikmin discovery, ship-part collection, thruster construction, and the final escape sequence.
+## Files
+- `campaign.json` — OpenNectar campaign format 1 manifest.
+- `zones/<zone>/map.json` — OpenNectar map format 2, Solo maps.
+
+## Validation
+The pack was checked for valid JSON, required campaign/map structure, all referenced zone map files, and five unique ship-part IDs. The OpenNectar runtime itself has not been launched here; final confirmation is the import test on your installed Android build.
