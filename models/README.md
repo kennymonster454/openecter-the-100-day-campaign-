@@ -1,9 +1,12 @@
-# Character model work
+# Character model assets
 
-Planned source models:
-- Leaf-covered captain.
-- Orange Pikmin (red-role recolour).
-- Cyan Pikmin (blue-role recolour).
-- White Pikmin (yellow-role recolour).
+The campaign currently uses OpenNectar's built-in character models. The custom models below are planned and are **not included** yet:
 
-These are not included as native `.nectarchar` files in version 0.2.0. OpenNectar character files must be fitted and exported with Model Maker; a generic GLB renamed to `.nectarchar` will not work. The importable campaign currently uses the game's built-in Pikmin models.
+- Leaf-covered captain / infected Olimar.
+- Orange Pikmin using the Red Pikmin gameplay slot.
+- Blue Pikmin.
+- Yellow Pikmin.
+
+These must be authored and exported as valid native .nectarchar assets with OpenNectar Model Maker, then referenced by the campaign/map pack in the format supported by the runtime. A GLB file renamed to .nectarchar is not a valid substitute.
+
+No custom character model should be described as installed or playable until the native asset is present and has been tested in OpenNectar.
