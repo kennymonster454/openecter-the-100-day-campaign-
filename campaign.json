@@ -3,41 +3,47 @@
   "meta": {
     "name": "Pikmin: The Last 100 Days",
     "author": "kennymonster454",
-    "version": "0.3.0",
+    "version": "1.0.0",
     "name_en": "Pikmin: The Last 100 Days"
   },
   "worldmap": "game",
-  "intro": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover five ship components and rebuild the pod thruster. The Orange Pikmin are the first to join you (using the Red Pikmin role), followed by Blue Pikmin in Shallow Basin after the first thruster is assembled. Reach day 20 to open High Falls, where Yellow Pikmin can reach high-up ship parts.",
-  "intro_en": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover five ship components and rebuild the pod thruster. The Orange Pikmin are the first to join you (using the Red Pikmin role), followed by Blue Pikmin in Shallow Basin after the first thruster is assembled. Reach day 20 to open High Falls, where Yellow Pikmin can reach high-up ship parts.",
+  "intro": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover nine ship parts and rebuild an escape craft. The Orange Pikmin (using the Red Pikmin role) are your first helpers. Recover the first three parts in Impact Site to assemble the thruster. Then reach Shallow Basin and find the Blue Onion. On Day 20, High Falls opens, where Yellow Pikmin can reach elevated parts.",
+  "intro_en": "Your one-way escape pod has crash-landed in an overgrown wilderness. A leaf-virus is spreading across the captain's face. You have 100 days to recover nine ship parts and rebuild an escape craft. The Orange Pikmin (using the Red Pikmin role) are your first helpers. Recover the first three parts in Impact Site to assemble the thruster. Then reach Shallow Basin and find the Blue Onion. On Day 20, High Falls opens, where Yellow Pikmin can reach elevated parts.",
   "diary": [
     {
       "day": 1,
       "zone": "impact_site",
-      "text": "The pod cannot fly. The Orange Onion is here, and the first two components should let me assemble a working thruster.",
-      "text_en": "The pod cannot fly. The Orange Onion is here, and the first two components should let me assemble a working thruster."
+      "text": "The pod is grounded. The Orange Onion is nearby. Three recovered parts should give me enough components to build a working thruster.",
+      "text_en": "The pod is grounded. The Orange Onion is nearby. Three recovered parts should give me enough components to build a working thruster."
+    },
+    {
+      "day": 2,
+      "zone": "impact_site",
+      "text": "The thruster is assembled! The escape pod can now reach the next region. I must find the Blue Onion and keep collecting parts.",
+      "text_en": "The thruster is assembled! The escape pod can now reach the next region. I must find the Blue Onion and keep collecting parts."
     },
     {
       "day": 3,
       "zone": "shallow_basin",
-      "text": "The thruster is ready. I found the Blue Onion in Shallow Basin.",
-      "text_en": "The thruster is ready. I found the Blue Onion in Shallow Basin."
+      "text": "I found the Blue Onion. Blue Pikmin can travel through the water and help recover the next three parts.",
+      "text_en": "I found the Blue Onion. Blue Pikmin can travel through the water and help recover the next three parts."
     },
     {
       "day": 20,
-      "text": "Day 20. A new route has opened: High Falls. The Yellow Pikmin should be able to reach the parts above the ground.",
-      "text_en": "Day 20. A new route has opened: High Falls. The Yellow Pikmin should be able to reach the parts above the ground."
+      "text": "Day 20. High Falls is now reachable. The Yellow Onion is there, and Yellow Pikmin can reach the high ledges.",
+      "text_en": "Day 20. High Falls is now reachable. The Yellow Onion is there, and Yellow Pikmin can reach the high ledges."
     },
     {
       "day": 70,
-      "text": "The last components are within reach. I need to finish the escape pod before day 100.",
-      "text_en": "The last components are within reach. I need to finish the escape pod before day 100."
+      "text": "Nine parts in total. I need to finish assembling the escape craft before the hundredth day.",
+      "text_en": "Nine parts in total. I need to finish assembling the escape craft before the hundredth day."
     }
   ],
   "zones": [
     {
       "id": "impact_site",
-      "name": "Escape Pod Clearing",
-      "name_en": "Escape Pod Clearing",
+      "name": "Impact Site",
+      "name_en": "Impact Site",
       "pos": [
         0.18,
         0.52
@@ -55,7 +61,7 @@
         "all": [
           {
             "type": "parts",
-            "count": 2
+            "count": 3
           }
         ]
       }
@@ -105,11 +111,11 @@
   },
   "ending": {
     "type": "parts",
-    "count": 5,
+    "count": 9,
     "dayLimit": 100,
-    "good": "The five components lock into place. The thrusters roar to life and the escape pod lifts above the canopy. You made it.",
-    "bad": "Day 100 has passed. The pod is still unfinished, and the leaf-virus has taken over the last of your strength. The journey ends here.",
-    "good_en": "The five components lock into place. The thrusters roar to life and the escape pod lifts above the canopy. You made it.",
-    "bad_en": "Day 100 has passed. The pod is still unfinished, and the leaf-virus has taken over the last of your strength. The journey ends here."
+    "good": "All nine ship parts are secured. You assemble them into a complete escape craft, ignite the thruster built back at Impact Site, and lift away from the planet before the hundredth day. You escaped!",
+    "bad": "Day 100 has passed. The escape craft is still incomplete, and the leaf-virus has overtaken the captain. The journey ends here.",
+    "good_en": "All nine ship parts are secured. You assemble them into a complete escape craft, ignite the thruster built back at Impact Site, and lift away from the planet before the hundredth day. You escaped!",
+    "bad_en": "Day 100 has passed. The escape craft is still incomplete, and the leaf-virus has overtaken the captain. The journey ends here."
   }
 }
