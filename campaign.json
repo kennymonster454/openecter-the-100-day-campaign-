@@ -1,0 +1,32 @@
+{
+  "id": "the_last_100_days",
+  "name": "Pikmin: The Last 100 Days",
+  "version": "0.1.0",
+  "description": "A stranded captain has 100 days to recover ship parts, build thrusters for a one-way escape pod, and escape a spreading leaf infection.",
+  "author": "kennymonster454",
+  "game": "OpenNectar",
+  "startingZone": "impact_site",
+  "dayLimit": 100,
+  "ending": {
+    "id": "escape",
+    "title": "The Last Launch",
+    "objective": "Recover the required ship components, finish the escape pod thrusters, and launch before day 100."
+  },
+  "progression": [
+    {"id": "landing", "title": "A One-Way Landing", "zone": "impact_site", "objective": "Explore the crash site and secure the escape pod."},
+    {"id": "first_squad", "title": "A Few Helping Hands", "zone": "impact_site", "objective": "Find and recruit the first Orange Pikmin."},
+    {"id": "shoreline", "title": "Across the Shallows", "zone": "impact_site", "objective": "Reach the waterline and discover Cyan Pikmin."},
+    {"id": "buried_cache", "title": "Under the Surface", "zone": "impact_site", "objective": "Use White Pikmin to uncover buried components."},
+    {"id": "thrusters", "title": "Build a Way Out", "zone": "impact_site", "objective": "Recover the parts needed to assemble the escape pod thrusters."},
+    {"id": "launch", "title": "Day 100", "zone": "impact_site", "objective": "Complete the pod and escape."}
+  ],
+  "pikminPalette": [
+    {"id": "orange", "name": "Orange Pikmin", "role": "red", "description": "Strong, heat-resistant worker; orange recolor."},
+    {"id": "cyan", "name": "Cyan Pikmin", "role": "blue", "description": "Water-capable worker; cyan recolor."},
+    {"id": "white", "name": "White Pikmin", "role": "yellow", "description": "Utility worker; white recolor."}
+  ],
+  "captain": {
+    "id": "leaf_infected_captain",
+    "description": "A stranded captain with a face partly obscured by layered leaves. The infection is a visible countdown story element, not a graphic injury."
+  }
+}
