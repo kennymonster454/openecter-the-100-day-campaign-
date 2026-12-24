@@ -1,0 +1,65 @@
+name: Build playable campaign pack
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'campaign.json'
+      - 'zones/**'
+      - '.github/workflows/build-campaign.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out campaign
+        uses: actions/checkout@v4
+
+      - name: Validate campaign and map files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          campaign = json.loads(Path("campaign.json").read_text())
+          assert campaign["format"] == 1
+          assert [z["id"] for z in campaign["zones"]] == [
+              "impact_site", "shallow_basin", "high_falls"
+          ]
+          expected = {
+              "impact_site": ["uf01", "uf02", "uf03"],
+              "shallow_basin": ["uf04", "uf05", "uf06"],
+              "high_falls": ["uf07", "uf08", "uf09"],
+          }
+          for zone, parts in expected.items():
+              data = json.loads(Path(f"zones/{zone}/map.json").read_text())
+              assert data["format"] == 2
+              assert [p["id"] for p in data["story"]["parts"]] == parts
+          print("Campaign manifest and all three maps validated.")
+          PY
+
+      - name: Package importable .nectarpack
+        run: |
+          mkdir -p dist
+          zip -r dist/Last-100-Days.nectarpack campaign.json zones
+
+      - name: Publish campaign release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: campaign-v1.0.0
+          name: Pikmin - The Last 100 Days (Playable Campaign Pack)
+          body: |
+            Importable Open-Nectar campaign pack.
+
+            Contains campaign.json and the three map folders:
+            Impact Site, Shallow Basin, and High Falls.
+
+            The pack is validated for JSON structure and expected ship-part placement.
+            Runtime gameplay still requires testing in Open-Nectar.
+          files: dist/Last-100-Days.nectarpack
+          fail_on_unmatched_files: true
+          make_latest: true
