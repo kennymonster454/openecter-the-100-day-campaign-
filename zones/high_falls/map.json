@@ -7,14 +7,14 @@
   "meta": {
     "name": "High Falls",
     "author": "kennymonster454",
-    "version": "1.0"
+    "version": "2.0"
   },
   "bounds": {
     "minX": -1600,
     "maxX": 1600,
     "minZ": -900,
     "maxZ": 900,
-    "wallHeight": 150
+    "wallHeight": 180
   },
   "environment": {
     "baseStage": "stages/chal0.ini",
@@ -38,6 +38,101 @@
     "source": "courses/practice/practice.mod",
     "cell": 50
   },
+  "blocks": [
+    {
+      "kind": "ground",
+      "pos": [
+        -800,
+        0,
+        350
+      ],
+      "size": [
+        500,
+        60,
+        350
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        0,
+        180,
+        -150
+      ],
+      "size": [
+        550,
+        60,
+        400
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        850,
+        360,
+        350
+      ],
+      "size": [
+        550,
+        60,
+        400
+      ]
+    },
+    {
+      "kind": "ground",
+      "pos": [
+        1250,
+        540,
+        -450
+      ],
+      "size": [
+        400,
+        60,
+        350
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        -250,
+        100,
+        0
+      ],
+      "size": [
+        100,
+        200,
+        700
+      ]
+    },
+    {
+      "kind": "wall",
+      "pos": [
+        500,
+        260,
+        0
+      ],
+      "size": [
+        100,
+        300,
+        700
+      ]
+    }
+  ],
+  "ponds": [
+    {
+      "center": [
+        -850,
+        -500
+      ],
+      "radius": [
+        380,
+        260
+      ],
+      "island": 0,
+      "depth": 130,
+      "surface": 0
+    }
+  ],
   "story": {
     "captains": [
       {
@@ -59,31 +154,38 @@
       {
         "color": "yellow",
         "pos": [
-          -350,
-          250
+          -1250,
+          500
         ],
         "buried": false
       }
     ],
     "parts": [
       {
-        "id": "uf04",
+        "id": "uf07",
         "pos": [
-          -100,
+          -950,
+          250
+        ]
+      },
+      {
+        "id": "uf08",
+        "pos": [
+          350,
           600
         ]
       },
       {
-        "id": "uf05",
+        "id": "uf09",
         "pos": [
-          500,
+          1150,
           650
         ]
       }
     ],
     "rules": {
       "objective": "parts",
-      "target": 2,
+      "target": 3,
       "days": 1,
       "startPikmin": {
         "blue": 0,
