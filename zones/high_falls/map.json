@@ -1,0 +1,105 @@
+{
+  "format": 2,
+  "modes": [
+    "solo"
+  ],
+  "symmetry": "none",
+  "meta": {
+    "name": "High Falls",
+    "author": "kennymonster454",
+    "version": "1.0"
+  },
+  "bounds": {
+    "minX": -1600,
+    "maxX": 1600,
+    "minZ": -900,
+    "maxZ": 900,
+    "wallHeight": 150
+  },
+  "environment": {
+    "baseStage": "stages/chal0.ini",
+    "fog": 1,
+    "brightness": 1,
+    "sun": {
+      "dir": [
+        0.32,
+        -0.92,
+        0.23
+      ]
+    },
+    "tint": [
+      255,
+      255,
+      255
+    ]
+  },
+  "terrain": {
+    "type": "flat",
+    "source": "courses/practice/practice.mod",
+    "cell": 50
+  },
+  "story": {
+    "captains": [
+      {
+        "pos": [
+          -250,
+          0
+        ],
+        "face": 0
+      }
+    ],
+    "ship": {
+      "pos": [
+        -500,
+        -100
+      ],
+      "face": 0
+    },
+    "onions": [
+      {
+        "color": "yellow",
+        "pos": [
+          -350,
+          250
+        ],
+        "buried": false
+      }
+    ],
+    "parts": [
+      {
+        "id": "uf04",
+        "pos": [
+          -100,
+          600
+        ]
+      },
+      {
+        "id": "uf05",
+        "pos": [
+          500,
+          650
+        ]
+      }
+    ],
+    "rules": {
+      "objective": "parts",
+      "target": 2,
+      "days": 1,
+      "startPikmin": {
+        "blue": 0,
+        "red": 0,
+        "yellow": 0
+      },
+      "medals": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0
+      }
+    }
+  },
+  "routes": {
+    "auto": true,
+    "step": 150,
+    "margin": 100
+  }
+}
